@@ -1,7 +1,7 @@
 // Dodgy Diagrams service worker (web build only). the version hash and the file list are filled in at build time.
-const VERSION = "0baa810562";
+const VERSION = "ce41de07fe";
 const CACHE = 'vnotes-' + VERSION;
-const FILES = ["./","assets/web-B-TxdYyI.js","assets/web-B1W2pP3M.css","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","index.html","manifest.webmanifest"];
+const FILES = ["./","assets/web-B1W2pP3M.css","assets/web-D8pDVhRN.js","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","index.html","manifest.webmanifest"];
 
 self.addEventListener('install', (e) => {
   // No skipWaiting: the page offers "New version available — Reload" and asks us to take over.
