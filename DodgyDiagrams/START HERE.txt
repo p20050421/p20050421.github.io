@@ -1,0 +1,19 @@
+DODGY DIAGRAMS
+
+First time
+1. Put this DodgyDiagrams folder somewhere permanent, for example in Documents.
+   (Still inside a ZIP? Right-click the ZIP > Extract All first.)
+2. Double-click "Install Dodgy Diagrams.cmd". It makes a shortcut on the Desktop and in the
+   Start menu, and opens the app. Nothing is really installed.
+   If Windows or your company blocks it: open "Dodgy Diagrams.html" instead. It is the same app.
+3. The app asks where to keep your files. Click "Choose folder", pick the Saved_Diagrams
+   folder next to this file, and allow Edge to edit files.
+   Everything you draw is then saved on this computer, in that folder.
+
+Every day
+Use the shortcut, or double-click "Open Dodgy Diagrams.cmd".
+
+New version
+Replace only "Dodgy Diagrams.html". Leave Saved_Diagrams alone.
+
+Each computer has its own drawings. To take them along, copy the whole Saved_Diagrams folder.
