@@ -1,21 +1,11 @@
 # Dodgy Diagrams
 
-Slides like PowerPoint, screen designs like Figma, and folders for all of it. It runs in Edge or Chrome and saves on your own computer.
+1. Click the green **Code** button, then **Download ZIP**.
+2. Right-click the ZIP and choose **Extract All**.
+3. Double-click **Open Dodgy Diagrams.cmd**.
 
-## Get it on a computer
+The first time, click **Choose folder** and pick **Saved_Diagrams**. Your drawings are saved there, on your own computer. They are never uploaded.
 
-1. Click **Code** (green button), then **Download ZIP**, and choose **Extract All**.
-2. Move the **DodgyDiagrams** folder somewhere permanent, such as Documents.
-3. Double-click **Install Dodgy Diagrams.cmd** for a shortcut, or just open **Dodgy Diagrams.html**.
-4. Click **Choose folder** and pick **Saved_Diagrams**.
+*Want a Desktop icon? Double-click **Install Dodgy Diagrams.cmd** once. If a batch file is blocked, open **Dodgy Diagrams.html** instead: it is the same app.*
 
-Only want the app? Open [Dodgy Diagrams.html](DodgyDiagrams/Dodgy%20Diagrams.html) and click the download button. That one file is everything.
-
-## What is in here
-
-| | |
-|---|---|
-| **DodgyDiagrams** | The app, its starter and the folder for your drawings |
-| **vnotes** | The online version: https://p20050421.github.io/vnotes/ |
-
-Drawings are never uploaded here. Each computer keeps its own.
+Online version: https://p20050421.github.io/vnotes/ (that is the **vnotes** folder)
